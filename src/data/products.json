@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "category": "electronics",
+    "price": 800
+  },
+  {
+    "id": 2,
+    "name": "Bluetooth Headphones",
+    "category": "electronics",
+    "price": 150
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "fashion",
+    "price": 120
+  }
+]
